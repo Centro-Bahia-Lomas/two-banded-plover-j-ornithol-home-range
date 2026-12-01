@@ -1,0 +1,15 @@
+{
+  "title": "Code and data for: Compact breeding ranges, occasional long-distance excursions and evidence of between-year site fidelity in the Two-banded Plover (Anarhynchus falklandicus)",
+  "upload_type": "software",
+  "description": "R code and analysis-ready GPS data to reproduce the breeding-season home-range analysis of Two-banded Plovers (Anarhynchus falklandicus) at Bahía Lomas, Chile (continuous-time movement models and autocorrelated kernel density estimation with the ctmm package). Accompanies the paper in the Journal of Ornithology.",
+  "creators": [
+    {"name": "Sandvig, Erik M.", "affiliation": "Centro Bahía Lomas, Universidad Santo Tomás, Chile", "orcid": "0000-0002-4180-000X"},
+    {"name": "Saldanha, Sarah", "affiliation": "Institut de Recerca de la Biodiversitat (IRBio), Universitat de Barcelona, Spain", "orcid": "0000-0003-0084-1929"},
+    {"name": "Contreras, Gabriela", "affiliation": "Red de Observadores de Aves y Vida Silvestre de Chile (ROC), Chile"},
+    {"name": "Galdames, Pablo", "affiliation": "Facultad de Ciencias Veterinarias y Pecuarias, Universidad de Chile, Chile"},
+    {"name": "Giovinazzi, Ludovica", "affiliation": "Department of Science, University of Rome Tre, Italy"},
+    {"name": "Norambuena, Heraldo V.", "affiliation": "Centro Bahía Lomas, Universidad Santo Tomás, Chile", "orcid": "0000-0003-0523-3682"}
+  ],
+  "keywords": ["Anarhynchus falklandicus", "Two-banded Plover", "home range", "AKDE", "ctmm", "site fidelity", "GPS telemetry"],
+  "access_right": "open"
+}

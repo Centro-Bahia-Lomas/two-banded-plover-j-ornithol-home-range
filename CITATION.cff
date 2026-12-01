@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this archive."
+title: "Code and data for: Compact breeding ranges, occasional long-distance excursions and evidence of between-year site fidelity in the Two-banded Plover (Anarhynchus falklandicus)"
+type: software
+authors:
+  - family-names: Sandvig
+    given-names: Erik M.
+    orcid: "https://orcid.org/0000-0002-4180-000X"
+    affiliation: "Centro Bahía Lomas, Universidad Santo Tomás, Chile"
+  - family-names: Saldanha
+    given-names: Sarah
+    orcid: "https://orcid.org/0000-0003-0084-1929"
+    affiliation: "Institut de Recerca de la Biodiversitat (IRBio), Universitat de Barcelona, Spain"
+  - family-names: Contreras
+    given-names: Gabriela
+    affiliation: "Red de Observadores de Aves y Vida Silvestre de Chile (ROC), Chile"
+  - family-names: Galdames
+    given-names: Pablo
+    affiliation: "Facultad de Ciencias Veterinarias y Pecuarias, Universidad de Chile, Chile"
+  - family-names: Giovinazzi
+    given-names: Ludovica
+    affiliation: "Department of Science, University of Rome Tre, Italy"
+  - family-names: Norambuena
+    given-names: Heraldo V.
+    orcid: "https://orcid.org/0000-0003-0523-3682"
+    affiliation: "Centro Bahía Lomas, Universidad Santo Tomás, Chile"
+repository-code: "https://github.com/Centro-Bahia-Lomas/two-banded-plover-j-ornithol-home-range"
+doi: "10.5281/zenodo.XXXXXXX"                                    # TODO: Zenodo DOI once minted
+keywords:
+  - Anarhynchus falklandicus
+  - autocorrelated kernel density estimation
+  - ctmm
+  - home range
+  - shorebirds
+  - site fidelity
+references:
+  - type: article
+    title: "Compact breeding ranges, occasional long-distance excursions and evidence of between-year site fidelity in the Two-banded Plover (Anarhynchus falklandicus)"
+    journal: "Journal of Ornithology"
+    status: in-press
+    authors:
+      - family-names: Sandvig
+        given-names: Erik M.

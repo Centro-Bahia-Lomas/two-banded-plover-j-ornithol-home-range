@@ -1,0 +1,12 @@
+bird_id,n,span_d,selected_model,tau_p_days,tau_p_CI_low,tau_p_CI_high,resident_model_selected,tau_resolved,verdict
+03CE 2024-25,1745,106.9,OUF error,1.924,1.39,2.663,TRUE,TRUE,range-resident
+0499 2024-25,1449,99.1,OUF anisotropic error,0.134,0.119,0.152,TRUE,TRUE,range-resident
+0A7A 2024-25,1467,99,OUF anisotropic error,0.335,0.286,0.392,TRUE,TRUE,range-resident
+03CE 2023-24,7991,95,OUF anisotropic error,1.681,1.565,1.805,TRUE,TRUE,range-resident
+04BB 2023-24,1503,93,OU anisotropic error,0.413,0.058,2.946,TRUE,TRUE,range-resident
+0A79 2024-25,1020,89.9,OUF anisotropic error,0.074,0.066,0.083,TRUE,TRUE,range-resident
+04A2 2023-24,130,74.7,OUf anisotropic error,0.06,0.051,0.071,TRUE,TRUE,range-resident
+03CF 2024-25,188,72,OUF anisotropic error,0.116,0.069,0.196,TRUE,TRUE,range-resident
+03CF 2023-24,192,64,OUF anisotropic error,0.232,0.142,0.381,TRUE,TRUE,range-resident
+03CB 2023-24,566,61.7,OUF anisotropic error,0.377,0,Inf,TRUE,FALSE,not range-resident
+049A 2023-24,494,45.8,OUf anisotropic error,0.051,0.046,0.057,TRUE,TRUE,range-resident

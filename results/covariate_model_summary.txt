@@ -1,0 +1,25 @@
+Exploratory model: log(ha95) ~ Sex + scale(mass_g), weights = 1/se_log^2
+One season per bird (highest DOF[area]). n = 8 birds, only 2 males, and 04BB has
+DOF[area] < 4 (low precision). This model cannot support inference.
+
+
+Call:
+stats::lm(formula = log_ha95 ~ Sex + scale(mass_g), data = cov_data, 
+    weights = 1/se_log^2)
+
+Weighted Residuals:
+       1        2        3        4        5        6        7        8 
+-38.0262  15.5137  22.1433   1.6010  -0.1028  -4.6770 -31.4832  -0.3502 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)     7.8182     0.4854  16.108 1.68e-05 ***
+SexMale        -3.4982     1.2268  -2.851   0.0358 *  
+scale(mass_g)  -0.6240     0.7133  -0.875   0.4217    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 25.27 on 5 degrees of freedom
+Multiple R-squared:  0.6311,	Adjusted R-squared:  0.4835 
+F-statistic: 4.276 on 2 and 5 DF,  p-value: 0.08268
+

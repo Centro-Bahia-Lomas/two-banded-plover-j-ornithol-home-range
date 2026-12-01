@@ -1,0 +1,11 @@
+bird_season,n,max_dist_km,pct_gt3,pct_gt4,pct_gt5,dip_statistic,dip_p,bimodal,genuine_long_range_excursion,note
+03CE 2023-24,7991,13.39882167827342,14.766612438993867,14.679013890626955,14.653985733950694,0.04340018458992623,0,TRUE,TRUE,"distant, well-separated second mode -- true excursion"
+03CE 2024-25,1745,8.110643429224092,17.191977077363894,17.134670487106018,17.077363896848137,0.06320068327509751,0,TRUE,TRUE,"distant, well-separated second mode -- true excursion"
+03CF 2023-24,192,3.3329004348586326,0.5208333333333333,0,0,0.05527728399387385,1.8673721786666153e-4,TRUE,FALSE,"dip test significant (large-n sensitivity) but negligible mass beyond threshold -- close-range substructure only, not an excursion"
+03CF 2024-25,188,4.029328921786713,1.5957446808510638,1.0638297872340425,0,0.06577203812210632,6.562917110652933e-6,TRUE,FALSE,"dip test significant (large-n sensitivity) but negligible mass beyond threshold -- close-range substructure only, not an excursion"
+0499 2024-25,1449,8.533767859798989,1.7943409247757072,1.2422360248447204,0.4140786749482402,0.02419409253150802,6.302850799944082e-6,TRUE,FALSE,"dip test significant (large-n sensitivity) but negligible mass beyond threshold -- close-range substructure only, not an excursion"
+049A 2023-24,494,4.764467878318911,16.599190283400812,12.753036437246964,0,0.10483939303662973,0,TRUE,FALSE,statistically bimodal but capped ~2.5-4.8km (close-range substructure) -- not a distant excursion
+04A2 2023-24,130,6.555925041234187,8.461538461538462,3.8461538461538463,3.8461538461538463,0.027153340055076306,0.7512879374857984,FALSE,FALSE,unimodal / no meaningful tail
+04BB 2023-24,1503,2.869808742064421,0,0,0,0.060338397601292254,0,TRUE,FALSE,"dip test significant (large-n sensitivity) but negligible mass beyond threshold -- close-range substructure only, not an excursion"
+0A79 2024-25,1020,2.520350827366201,0,0,0,0.01662040314535066,0.05569886899469911,FALSE,FALSE,unimodal / no meaningful tail
+0A7A 2024-25,1467,13.253567987256902,17.109747784594408,16.768916155419223,15.541922290388548,0.04570975947428309,0,TRUE,TRUE,"distant, well-separated second mode -- true excursion"

@@ -1,0 +1,11 @@
+cache/
+logs_*.txt
+run_all.log
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Rplots.pdf
+fig.log
+# restricted data: distributed via a restricted-access Zenodo record, never committed
+data/tbpl_*.csv

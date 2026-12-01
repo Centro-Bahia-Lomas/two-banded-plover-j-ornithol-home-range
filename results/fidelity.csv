@@ -1,0 +1,3 @@
+bird,season_pair,overlap_est,overlap_CI_low,overlap_CI_high,nest_distance_m,overlap_territory_est,overlap_territory_CI_low,overlap_territory_CI_high,core_centroid_distance_whole_season_m,core_centroid_distance_territory_m,territory_scale_note
+03CE,03CE 2023-24 vs 03CE 2024-25,0.9844999909731297,0.9470130776703334,0.9994141057474029,492.822524841436,0.8510054928160532,0.8237145171931883,0.8766004895023894,578.2381317720718,404.73274467505314,"recomputed on excursion-excluded (territory-scale) AKDEs, jointly fit + grid-aligned"
+03CF,03CF 2023-24 vs 03CF 2024-25,0.7660945955091577,0.6838997873458017,0.8412437719039181,NA,NA,NA,NA,626.1464553978152,NA,no excursion decomposition (dip-test screen found no genuine long-range excursion mode); whole-season value only
