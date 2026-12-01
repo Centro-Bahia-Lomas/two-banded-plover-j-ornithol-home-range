@@ -1,6 +1,6 @@
 # Two-banded Plover breeding-season home ranges, Bahía Lomas, Chile
 
-Code and analysis-ready data for
+Code, fitted models and results for
 
 > Sandvig EM, Saldanha S, Contreras G, Galdames P, Giovinazzi L, Norambuena HV (in press).
 > Compact breeding ranges, occasional long-distance excursions and evidence of between-year
