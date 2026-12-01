@@ -7,7 +7,7 @@ Code, fitted models and results for
 > site fidelity in the Two-banded Plover (*Anarhynchus falklandicus*). *Journal of Ornithology*.
 
 Code and data: https://github.com/Centro-Bahia-Lomas/two-banded-plover-j-ornithol-home-range
-Archive: Zenodo DOI `10.5281/zenodo.XXXXXXX` (to be added)
+Code archive: https://doi.org/10.5281/zenodo.24719817
 
 The analysis starts from cleaned GPS fixes (`data/`, restricted access, see below) and reproduces every number in the
 paper's tables and figures: range-residency gate, AKDE home ranges, population mean,

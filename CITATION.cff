@@ -25,7 +25,7 @@ authors:
     orcid: "https://orcid.org/0000-0003-0523-3682"
     affiliation: "Centro Bahía Lomas, Universidad Santo Tomás, Chile"
 repository-code: "https://github.com/Centro-Bahia-Lomas/two-banded-plover-j-ornithol-home-range"
-doi: "10.5281/zenodo.XXXXXXX"                                    # TODO: Zenodo DOI once minted
+doi: "10.5281/zenodo.24719817"
 keywords:
   - Anarhynchus falklandicus
   - autocorrelated kernel density estimation
