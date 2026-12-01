@@ -36,7 +36,7 @@ cache/           fitted ctmm objects (large; created on first run, not tracked)
 
 The tracking data (GPS fixes, tag metadata, biometrics, nest records) are not public because
 we plan further analyses with them. They are freely available on request for any purpose:
-request access to the restricted Zenodo record (DOI to be added) or write to the corresponding
+request access to the restricted Zenodo record (DOI 10.5281/zenodo.24719182, https://doi.org/10.5281/zenodo.24719182) or write to the corresponding
 author. Put the four files `tbpl_*.csv` in `data/` and the scripts run unchanged. Everything
 else needed to reproduce the paper (code, fitted models, all result tables and figures, and
 the data dictionary in `data/README.md`) is in this repository.
